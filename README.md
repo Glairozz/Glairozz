@@ -12,13 +12,9 @@
     <br/>
     and intelligent system design.
   </p> 
-  
-  <br/> 
-  
+  <br/>  
 </div>
-
 ---
-
 <div align="center">
   <h3>Technical Capabilities & Ecosystem</h3>
   <p><b>Programming Languages</b></p>
@@ -73,7 +69,9 @@
       <img src="https://img.shields.io/badge/Java_AWT-0f172a?style=for-the-badge&logo=openjdk&logoColor=38BDF8" alt="Java AWT"/>
     </a>
   </p>
+  
   <br/>
+  
   <p><b>Databases</b></p>
   <p>
     <a href="https://www.mysql.com/">
