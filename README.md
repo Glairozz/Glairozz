@@ -14,7 +14,9 @@
     <br/>
     and intelligent system design.
   </p> 
+  
   <br/>  
+  
 </div>
 
 ---
@@ -41,8 +43,11 @@
     <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
       <img src="https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css3&logoColor=38BDF8" alt="CSS3"/>
     </a>
+    
   </p> 
+  
   <br/>  
+  
   <p><b>Frameworks, Libraries & UI Development</b></p>
   <p>
     <a href="https://react.dev/">
@@ -85,6 +90,7 @@
     <a href="https://www.mongodb.com/">
       <img src="https://img.shields.io/badge/MongoDB-0f172a?style=for-the-badge&logo=mongodb&logoColor=38BDF8" alt="MongoDB"/>
     </a>
+    
   </p>
   
   <br/>
@@ -125,9 +131,13 @@
       <img src="https://img.shields.io/badge/Figma-0f172a?style=for-the-badge&logo=figma&logoColor=38BDF8" alt="Figma"/>
     </a>
   </p>
+  
 </div>
+
 <br/>
+
 ---
+
 <div align="center">
   <h3>Connect & Collaborate</h3>
   <a href="https://www.linkedin.com/in/glairozz-blair-punay-11259a380/">
