@@ -2,9 +2,7 @@
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Engineer;AI+Engineer;Computer+Science+Student" alt="Typing SVG" />
   </a>
-  
   <br/>
-  
   <h1>Glairozz Blair Punay</h1>
   <p>
     <b>Computer Science Student</b> at <i>Manuel S. Enverga University Foundation</i>
@@ -14,13 +12,9 @@
     <br/>
     and intelligent system design.
   </p> 
-  
-  <br/>  
-  
+  <br/>   
 </div>
-
 ---
-
 <div align="center">
   <h3>Technical Capabilities & Ecosystem</h3>
   <p><b>Programming Languages</b></p>
