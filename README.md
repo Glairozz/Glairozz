@@ -36,12 +36,9 @@
     </a>
     <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
       <img src="https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css3&logoColor=38BDF8" alt="CSS3"/>
-    </a>
-    
+    </a> 
   </p> 
-  
   <br/>  
-  
   <p><b>Frameworks, Libraries & UI Development</b></p>
   <p>
     <a href="https://react.dev/">
@@ -70,12 +67,9 @@
     </a>
     <a href="https://docs.oracle.com/javase/8/docs/technotes/guides/awt/">
       <img src="https://img.shields.io/badge/Java_AWT-0f172a?style=for-the-badge&logo=openjdk&logoColor=38BDF8" alt="Java AWT"/>
-    </a>
-    
+    </a> 
   </p>
-  
   <br/>
-  
   <p><b>Databases</b></p>
   <p>
     <a href="https://www.mysql.com/">
