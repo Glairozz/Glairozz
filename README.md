@@ -11,10 +11,14 @@
     Specializing in robust software architectures, responsive web development,
     <br/>
     and intelligent system design.
-  </p> 
-  <br/>   
+  </p>
+  
+  <br/> 
+  
 </div>
+
 ---
+
 <div align="center">
   <h3>Technical Capabilities & Ecosystem</h3>
   <p><b>Programming Languages</b></p>
@@ -68,8 +72,11 @@
     <a href="https://docs.oracle.com/javase/8/docs/technotes/guides/awt/">
       <img src="https://img.shields.io/badge/Java_AWT-0f172a?style=for-the-badge&logo=openjdk&logoColor=38BDF8" alt="Java AWT"/>
     </a> 
+    
   </p>
+  
   <br/>
+  
   <p><b>Databases</b></p>
   <p>
     <a href="https://www.mysql.com/">
@@ -118,6 +125,7 @@
     <a href="https://www.figma.com/">
       <img src="https://img.shields.io/badge/Figma-0f172a?style=for-the-badge&logo=figma&logoColor=38BDF8" alt="Figma"/>
     </a>
+    
   </p>
   
 </div>
