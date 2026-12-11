@@ -12,9 +12,13 @@
     <br/>
     and intelligent system design.
   </p>
+  
   <br/> 
+  
 </div>
+
 ---
+
 <div align="center">
   <h3>Technical Capabilities & Ecosystem</h3>
   <p><b>Programming Languages</b></p>
@@ -37,8 +41,11 @@
     <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
       <img src="https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css3&logoColor=38BDF8" alt="CSS3"/>
     </a> 
+    
   </p> 
+  
   <br/>  
+  
   <p><b>Frameworks, Libraries & UI Development</b></p>
   <p>
     <a href="https://react.dev/">
