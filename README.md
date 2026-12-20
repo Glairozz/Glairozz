@@ -12,13 +12,9 @@
     <br/>
     and intelligent system design.
   </p>
-  
   <br/> 
-  
 </div>
-
 ---
-
 <div align="center">
   <h3>Technical Capabilities & Ecosystem</h3>
   <p><b>Programming Languages</b></p>
