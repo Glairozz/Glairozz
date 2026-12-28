@@ -67,9 +67,12 @@
     </a>
     <a href="https://docs.oracle.com/javase/8/docs/technotes/guides/awt/">
       <img src="https://img.shields.io/badge/Java_AWT-0f172a?style=for-the-badge&logo=openjdk&logoColor=38BDF8" alt="Java AWT"/>
-    </a>   
+    </a>  
+    
   </p>
+  
   <br/>
+  
   <p><b>Databases</b></p>
   <p>
     <a href="https://www.mysql.com/">
@@ -77,9 +80,12 @@
     </a>
     <a href="https://www.mongodb.com/">
       <img src="https://img.shields.io/badge/MongoDB-0f172a?style=for-the-badge&logo=mongodb&logoColor=38BDF8" alt="MongoDB"/>
-    </a> 
+    </a>
+    
   </p>
+  
   <br/
+  
   <p><b>Development Tools & Platforms</b></p>
   <p>
     <a href="https://git-scm.com/">
