@@ -134,7 +134,7 @@
 
 <br/>
 
-—-
+---
 
 <div align="center">
   <h3>Connect & Collaborate</h3>
