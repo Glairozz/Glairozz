@@ -12,8 +12,11 @@
     <br/>
     and intelligent system design.
   </p>
+  
   <br/> 
+  
 </div>
+
 
 ---
 
@@ -39,11 +42,8 @@
     <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
       <img src="https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css3&logoColor=38BDF8" alt="CSS3"/>
     </a>  
-    
   </p>
-  
   <br/> 
-  
   <p><b>Frameworks, Libraries & UI Development</b></p>
   <p>
     <a href="https://react.dev/">
